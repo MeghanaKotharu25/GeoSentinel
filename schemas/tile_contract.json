@@ -1,0 +1,12 @@
+{
+  "tile_id": "nh7_r012_c034",
+  "corridor": "NH-7",
+  "acq_date": "2023-07-15",
+  "utm_zone": "EPSG:32644",
+  "segment_id": "osm_nh7_seg_0042",
+  "s1_vv_delta_db": -2.41,
+  "s2_ndvi_delta": -0.32,
+  "slope_mean_deg": 34.5,
+  "cv_prob_mean": 0.78,
+  "distance_to_road_m": 45.2
+}

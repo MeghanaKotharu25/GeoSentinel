@@ -1,0 +1,13 @@
+data/
+*.SAFE/
+*.zip
+*.tif
+*.tiff
+*.h5
+*.parquet
+*.pt
+*.pth
+.env
+__pycache__/
+*.py[cod]
+.DS_Store
